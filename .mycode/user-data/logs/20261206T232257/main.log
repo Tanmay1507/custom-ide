@@ -1,0 +1,58 @@
+2026-12-06 23:22:57.707 [info] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\main, active: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\main\v24.22.1-x64-d4bb394e)
+2026-12-06 23:22:57.707 [info] StorageMainService: creating application shared storage
+2026-12-06 23:22:57.707 [info] [shared storage] Creating shared storage database at 'c:\Users\tanmay Wagh\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+2026-12-06 23:22:57.707 [info] [shared storage] Initializing fallback application storage (path: e:\saas\ide\.mycode\user-data\User\globalStorage\state.vscdb)
+2026-12-06 23:22:57.771 [info] [shared storage] Fallback application storage initialized with 88 items
+2026-12-06 23:22:59.343 [info] update#setState idle
+2026-12-06 23:22:59.445 [info] AgentHostProcessManager: agent host started
+2026-12-06 23:23:00.628 [warning] updateWindowsJumpList#setJumpList unexpected result: customCategoryAccessDeniedError
+2026-12-06 23:23:03.906 [error] [AgentHost:stderr] Unknown channel: agentHostManagement
+
+2026-12-06 23:23:29.456 [info] update#setState checking for updates
+2026-12-06 23:23:29.763 [info] update#setState downloading
+2026-12-06 23:25:56.160 [warning] No ptyHost heartbeat after 6 seconds
+2026-12-06 23:25:56.322 [info] update#setState downloaded
+2026-12-06 23:27:46.146 [info] update#setState ready
+2026-12-06 23:32:48.167 [error] update#isLatestVersion(): failed to check for updates
+2026-12-06 23:32:48.168 [error] Canceled: Canceled
+    at Yl.value (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:365:32854)
+    at C._deliver (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:3606)
+    at C._deliverQueue (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:3695)
+    at C.fire (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:4029)
+    at Ua.cancel (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:7217)
+    at Qe.cancel (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:7755)
+    at file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:268:15028
+    at async ma.checkForOverwriteUpdates (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:268:15041)
+2026-12-06 23:37:48.162 [error] update#isLatestVersion(): failed to check for updates
+2026-12-06 23:37:48.162 [error] Canceled: Canceled
+    at Yl.value (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:365:32854)
+    at C._deliver (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:3606)
+    at C._deliverQueue (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:3695)
+    at C.fire (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:4029)
+    at Ua.cancel (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:7217)
+    at Qe.cancel (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:7755)
+    at file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:268:15028
+    at async ma.checkForOverwriteUpdates (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:268:15041)
+2026-12-06 23:42:48.156 [info] update#readyStateCheck: newer update available, restarting update machinery
+2026-12-06 23:42:49.247 [info] update#setState overwriting
+2026-12-06 23:42:49.349 [info] update#setState ready
+2026-12-06 23:47:50.103 [info] update#readyStateCheck: newer update available, restarting update machinery
+2026-12-06 23:47:50.103 [info] update#setState overwriting
+2026-12-06 23:47:54.984 [info] update#setState ready
+2026-12-06 23:52:56.256 [info] update#readyStateCheck: newer update available, restarting update machinery
+2026-12-06 23:52:56.256 [info] update#setState overwriting
+2026-12-06 23:52:56.734 [info] update#setState downloading
+2026-12-06 23:52:59.070 [info] update#setState downloading
+2026-12-06 23:53:51.834 [info] update#setState downloaded
+2026-12-06 23:55:04.334 [info] update#setState ready
+2026-12-07 00:55:06.056 [info] Extension host with pid 20568 exited with code: 0, signal: unknown.
+2026-12-07 00:55:06.388 [error] update#isLatestVersion(): failed to check for updates
+2026-12-07 00:55:06.389 [error] Canceled: Canceled
+    at Yl.value (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:365:32854)
+    at C._deliver (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:3606)
+    at C._deliverQueue (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:3695)
+    at C.fire (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:4029)
+    at Ua.cancel (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:7217)
+    at Qe.cancel (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:31:7755)
+    at file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:268:15028
+    at async ma.checkForOverwriteUpdates (file:///C:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/out/mainImpl.js:268:15041)

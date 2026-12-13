@@ -1,0 +1,27 @@
+2026-11-19 22:15:33.698 [info] [main] Log level: Info
+2026-11-19 22:15:33.698 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-11-19 22:15:33.876 [info] [main] Using git "2.39.1.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-11-19 22:15:33.877 [info] [Model][doInitialScan] Initial repository scan started
+2026-11-19 22:15:34.155 [info] > git rev-parse --show-toplevel [243ms]
+2026-11-19 22:15:34.156 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:34.466 [info] > git rev-parse --show-toplevel [289ms]
+2026-11-19 22:15:34.466 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:34.808 [info] > git rev-parse --show-toplevel [315ms]
+2026-11-19 22:15:34.809 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:35.222 [info] > git rev-parse --show-toplevel [388ms]
+2026-11-19 22:15:35.223 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:35.653 [info] > git rev-parse --show-toplevel [413ms]
+2026-11-19 22:15:35.653 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:35.939 [info] > git rev-parse --show-toplevel [266ms]
+2026-11-19 22:15:35.939 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:36.400 [info] > git rev-parse --show-toplevel [443ms]
+2026-11-19 22:15:36.400 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:36.964 [info] > git rev-parse --show-toplevel [535ms]
+2026-11-19 22:15:36.964 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:37.318 [info] > git rev-parse --show-toplevel [338ms]
+2026-11-19 22:15:37.318 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:37.552 [info] > git rev-parse --show-toplevel [216ms]
+2026-11-19 22:15:37.552 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-11-19 22:15:37.553 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-11-19 22:15:46.757 [info] > git rev-parse --show-toplevel [236ms]
+2026-11-19 22:15:46.757 [info] fatal: not a git repository (or any of the parent directories): .git

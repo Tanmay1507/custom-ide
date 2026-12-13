@@ -1,0 +1,11 @@
+2026-11-19 18:25:03.501 [info] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\node-compile-cache\main, active: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\node-compile-cache\main\v24.22.1-x64-7034790f)
+2026-11-19 18:25:03.501 [info] StorageMainService: creating application shared storage
+2026-11-19 18:25:03.501 [info] [shared storage] Creating shared storage database at 'c:\Users\tanmay Wagh\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+2026-11-19 18:25:03.501 [info] [shared storage] Initializing fallback application storage (path: e:\saas\ide\.mycode\user-data\User\globalStorage\state.vscdb)
+2026-11-19 18:25:03.537 [info] [shared storage] Fallback application storage initialized with 86 items
+2026-11-19 18:25:04.398 [info] update#setState idle
+2026-11-19 18:25:04.463 [info] AgentHostProcessManager: agent host started
+2026-11-19 18:25:06.431 [warning] updateWindowsJumpList#setJumpList unexpected result: customCategoryAccessDeniedError
+2026-11-19 18:25:34.457 [info] update#setState checking for updates
+2026-11-19 18:25:34.554 [info] update#setState idle
+2026-11-19 18:25:52.720 [info] Extension host with pid 9196 exited with code: 0, signal: unknown.

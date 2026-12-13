@@ -1,0 +1,59 @@
+2026-11-19 17:50:31.573 [info] Agent Host process started successfully
+2026-11-19 17:50:31.696 [info] AgentService initialized
+2026-11-19 17:50:31.704 [info] Registering agent provider: copilotcli
+2026-11-19 17:50:31.705 [info] Registering agent provider: claude
+2026-11-19 17:50:31.707 [info] [Copilot] Auto presentation: Auto without tiers (fallback): CAPI provided no Auto tiers
+2026-11-19 17:50:31.708 [info] Registering agent provider: codex
+2026-11-19 17:50:31.709 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 17:50:31.710 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 17:50:31.720 [info] [Claude] Models refreshed (merged). Count: 0, 
+2026-11-19 17:50:31.746 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 17:50:31.756 [info] [ProtocolServer] Initialize: clientId=457d98b7-22bd-4c55-a73d-80b7b05ec422, protocolVersions=[1.0.0, 0.10.0, 0.9.0]
+2026-11-19 17:50:31.775 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-11-19 17:50:31.793 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-11-19 17:50:31.794 [info] [CopilotDiscovery] Started: maxCandidateWatches=32, maxConcurrentStats=4, coalesceMs=500
+2026-11-19 17:50:31.794 [info] [AgentService] sessions_v2 import for provider copilotcli: 0 synchronized, 0 current, 0 excluded, 0 stale exclusions, 0 incomplete, 0 failed, marker set in 82ms (0 db opens, 0 db stats)
+2026-11-19 17:50:31.798 [info] [CopilotDiscovery] Scan 1 started: initial=true, candidates=0, reasons={}, watched=0, pending=0, ignoredHostEvents=0
+2026-11-19 17:50:31.799 [info] [Copilot] Listing discoverable chats...
+2026-11-19 17:50:31.799 [info] [Copilot] Starting CopilotClient...
+2026-11-19 17:50:31.801 [info] [Copilot] Enabled runtime feature flag DYNAMIC_AUTO_TIERS
+2026-11-19 17:50:31.801 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-11-19 17:50:31.801 [info] [Copilot] Enabled repository-size-gated tgrep indexed search
+2026-11-19 17:50:31.812 [info] [Copilot] Using bundled runtime path: c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\node_modules.asar.unpacked\@github\copilot-sdk-win32-x64\prebuilds\win32-x64\copilot-runtime.exe
+2026-11-19 17:50:31.813 [info] [Copilot] The Copilot runtime resolves proxies and Kerberos tickets through this agent host
+2026-11-19 17:50:32.514 [info] [Copilot] Startup config changed while the legacy client was starting; re-acquiring the client with the current config
+2026-11-19 17:50:32.515 [info] [Copilot] Starting CopilotClient...
+2026-11-19 17:50:32.516 [info] [Copilot] Enabled runtime feature flag DYNAMIC_AUTO_TIERS
+2026-11-19 17:50:32.516 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-11-19 17:50:32.516 [info] [Copilot] Enabled repository-size-gated tgrep indexed search
+2026-11-19 17:50:32.519 [info] [Copilot] Using bundled runtime path: c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\node_modules.asar.unpacked\@github\copilot-sdk-win32-x64\prebuilds\win32-x64\copilot-runtime.exe
+2026-11-19 17:50:32.519 [info] [Copilot] The Copilot runtime resolves proxies and Kerberos tickets through this agent host
+2026-11-19 17:50:32.542 [info] [WebSocketProtocol] Server listening on socket \\.\pipe\vscode-agent-host-70b1015f97e27d7fa141b48b4e77df4cfb27c71c7fd08761294652c4cf1233a7-BQsB5dMGY72AoGddSjaURA
+2026-11-19 17:50:32.881 [info] [Copilot] CopilotClient started successfully
+2026-11-19 17:50:32.888 [info] [Copilot] Listed 0 SDK session(s) for discoverable chats
+2026-11-19 17:50:32.898 [info] [CopilotDiscovery] Scan 1 catalog: sdkSessions=0, candidates=0, listMs=1089, classifyMs=10, published=0, external=0, legacy=0, known=0, disabledLegacy=0, archivedLegacy=0, missingCwd=0, unsupportedClient=0, stale=0, failed=0
+2026-11-19 17:50:32.898 [info] [CopilotDiscovery] Scan 1 finished: elapsedMs=1099, completed=0, pending=0, watched=0, overflow=0, ignoredHostEvents=0
+2026-11-19 17:50:33.204 [info] [node-compile-cache] agent-host: packaged cache enabled (status: enabled, configured: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\node-compile-cache\agent-host, active: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\node-compile-cache\agent-host\v24.22.1-x64-7034790f)
+2026-11-19 17:50:33.463 [info] [AgentService] pruned 0 stale external session row(s) older than 30 days
+2026-11-19 17:50:33.465 [info] [Claude] SDK not downloaded yet; deferring chat discovery
+2026-11-19 17:56:54.304 [warning] [agentHostGitService] > git rev-parse --show-toplevel failed; full stderr:
+fatal: not a git repository (or any of the parent directories): .git
+
+2026-11-19 17:56:54.734 [info] [Copilot] Created hidden customization policy session
+2026-11-19 18:06:55.171 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-11-19 18:19:44.653 [info] [ProtocolServer] Client disconnected: 457d98b7-22bd-4c55-a73d-80b7b05ec422, subscriptions=1
+2026-11-19 18:19:44.654 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 18:19:45.904 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 18:19:46.104 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 18:19:46.188 [info] [ProtocolServer] Initialize: clientId=01890339-db29-4af9-859f-6011d1fc6605, protocolVersions=[1.0.0, 0.10.0, 0.9.0]
+2026-11-19 18:19:48.067 [warning] [agentHostGitService] > git rev-parse --show-toplevel failed; full stderr:
+fatal: not a git repository (or any of the parent directories): .git
+
+2026-11-19 18:19:48.442 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-11-19 18:19:48.444 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-11-19 18:19:48.454 [info] [Copilot] Created hidden customization policy session
+2026-11-19 18:25:02.514 [info] [ProtocolServer] Client disconnected: 01890339-db29-4af9-859f-6011d1fc6605, subscriptions=1
+2026-11-19 18:25:02.516 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 18:25:02.517 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-11-19 18:25:02.521 [info] AgentService: shutting down all providers...
+2026-11-19 18:25:02.522 [info] [Copilot] Shutting down...

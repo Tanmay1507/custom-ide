@@ -1,0 +1,11 @@
+--- a/src/vs/workbench/browser/parts/titlebar/titlebarPart.ts
++++ b/src/vs/workbench/browser/parts/titlebar/titlebarPart.ts
+@@ -102,6 +102,8 @@ export class TitlebarPart extends Part implements ITitleService {
+ 		this.title = this.element.appendChild($('div.window-title'));
+ 		this.leftContent = this.element.appendChild($('div.titlebar-left'));
+ 		this.centerContent = this.element.appendChild($('div.titlebar-center'));
++		// Custom MyCode brand badge injection into top titlebar
++		this.leftContent.classList.add('mycode-branded-titlebar');
+ 		this.rightContent = this.element.appendChild($('div.titlebar-right'));
+ 
+ 		this.customTitle = this._register(this.instantiationService.createInstance(CustomTitle, this.title));

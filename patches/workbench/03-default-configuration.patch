@@ -1,0 +1,18 @@
+--- a/src/vs/workbench/browser/workbench.contribution.ts
++++ b/src/vs/workbench/browser/workbench.contribution.ts
+@@ -115,6 +115,14 @@ Registry.as<IConfigurationRegistry>(ConfigurationExtensions.Configuration).regi
+ 		'workbench.colorTheme': {
+ 			type: 'string',
+ 			description: nls.localize('colorTheme', "Specifies the color theme used in the workbench."),
+-			default: isWindows ? 'Default Dark Modern' : 'Default Dark Modern',
++			default: 'MyCode Modern Dark',
++		},
++		'telemetry.telemetryLevel': {
++			type: 'string',
++			description: nls.localize('telemetryLevel', "Controls telemetry collection."),
++			default: 'off'
++		},
++		'editor.fontFamily': {
++			type: 'string',
++			default: "'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace"
+ 		}

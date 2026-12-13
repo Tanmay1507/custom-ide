@@ -1,0 +1,126 @@
+name: Build and Release MyCode IDE
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      vscode_version:
+        description: 'Code - OSS upstream release tag (e.g. 1.96.2)'
+        required: true
+        default: '1.96.2'
+
+jobs:
+  build:
+    name: Build (${{ matrix.os }} - ${{ matrix.arch }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-2022
+            arch: x64
+            npm_arch: x64
+            gulp_task: vscode-win32-x64
+            installer_task: vscode-win32-x64-inno-updater
+            artifact_name: MyCode-win32-x64
+          - os: ubuntu-22.04
+            arch: x64
+            npm_arch: x64
+            gulp_task: vscode-linux-x64
+            installer_task: vscode-linux-x64-build-deb
+            artifact_name: MyCode-linux-x64
+          - os: macos-14
+            arch: arm64
+            npm_arch: arm64
+            gulp_task: vscode-darwin-arm64
+            artifact_name: MyCode-darwin-arm64
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout MyCode distribution repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20.x
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'yarn'
+          cache-dependency-path: 'upstream/vscode/yarn.lock'
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Linux Build Dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libx11-dev libxkbfile-dev libsecret-1-dev libkrb5-dev fakeroot rpm
+
+      - name: Clone upstream Code - OSS
+        run: |
+          git clone --depth 1 --branch ${{ github.event.inputs.vscode_version || '1.96.2' }} https://github.com/microsoft/vscode.git upstream/vscode
+
+      - name: Inject custom branding & built-in AI assistant
+        run: |
+          cp product.json upstream/vscode/product.json
+          cp -r extensions/mycode-ai-assistant upstream/vscode/extensions/mycode-ai-assistant
+
+      - name: Apply Workbench patches
+        run: |
+          node scripts/apply-patches.js
+
+      - name: Install dependencies and compile native modules
+        working-directory: upstream/vscode
+        env:
+          NODE_OPTIONS: "--max-old-space-size=8192"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          yarn --frozen-lockfile --check-files
+
+      - name: Compile and package IDE distribution
+        working-directory: upstream/vscode
+        env:
+          NODE_OPTIONS: "--max-old-space-size=8192"
+        run: |
+          yarn gulp ${{ matrix.gulp_task }}
+
+      - name: Compile installer packages
+        if: matrix.installer_task != ''
+        working-directory: upstream/vscode
+        env:
+          NODE_OPTIONS: "--max-old-space-size=8192"
+        run: |
+          yarn gulp ${{ matrix.installer_task }}
+
+      - name: Upload Build Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact_name }}
+          path: |
+            upstream/vscode/.build/**/*.zip
+            upstream/vscode/.build/**/*.deb
+            upstream/vscode/.build/**/*.exe
+            upstream/vscode/.build/**/*.dmg
+
+  release:
+    name: Publish GitHub Release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            */*.zip
+            */*.deb
+            */*.exe
+            */*.dmg
+          generate_release_notes: true

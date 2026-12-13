@@ -1,0 +1,22 @@
+{
+  "workbench.colorTheme": "MyCode Modern Dark",
+  "workbench.startupEditor": "welcomePage",
+  "workbench.editor.restoreViewState": false,
+  "window.title": "Stark IDE - ${activeEditorShort}${dirty}",
+  "window.dialogStyle": "custom",
+  "window.titleBarStyle": "custom",
+  "telemetry.telemetryLevel": "off",
+  "editor.fontFamily": "'Cascadia Code', 'Fira Code', Consolas, monospace",
+  "editor.fontSize": 14,
+  "editor.fontLigatures": true,
+  "editor.smoothScrolling": true,
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.inlineSuggest.enabled": true,
+  "workbench.tree.indent": 16,
+  "workbench.tree.renderIndentGuides": "always",
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "extensions.autoUpdate": "off"
+}

@@ -1,0 +1,56 @@
+{
+  "nameShort": "MyCode",
+  "nameLong": "MyCode IDE",
+  "applicationName": "mycode",
+  "dataFolderName": ".mycode",
+  "version": "1.96.2",
+  "commit": "5da481fa7ff0f6492bfb37f4cb6fe5db5d2cfba8",
+  "date": "2026-11-19T00:00:00.000Z",
+  "win32MutexName": "mycode",
+  "win32DirName": "MyCode",
+  "win32NameVersion": "MyCode",
+  "win32RegValueName": "MyCode",
+  "win32AppUserModelId": "MyCode.MyCodeIDE",
+  "win32ShellNameShort": "MyCode",
+  "darwinBundleIdentifier": "com.mycompany.mycode",
+  "linuxIconName": "mycode",
+  "licenseName": "MIT",
+  "licenseUrl": "https://github.com/mycompany/mycode/blob/main/LICENSE",
+  "serverLicenseUrl": "https://github.com/mycompany/mycode/blob/main/LICENSE",
+  "serverGreeting": [],
+  "serverLicense": [],
+  "urlProtocol": "mycode",
+  "quality": "stable",
+  "reportIssueUrl": "https://github.com/mycompany/mycode/issues",
+  "extensionsGallery": {
+    "serviceUrl": "https://open-vsx.org/vscode/gallery",
+    "itemUrl": "https://open-vsx.org/vscode/item",
+    "resourceUrlTemplate": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/{path}",
+    "controlUrl": "https://open-vsx.org/vscode/control"
+  },
+  "linkProtectionTrustedDomains": [
+    "https://open-vsx.org",
+    "https://github.com"
+  ],
+  "extensionEnabledApiProposals": {
+    "mycode.mycode-ai-assistant": [
+      "chatProvider",
+      "chatParticipantPrivate",
+      "inlineCompletions",
+      "terminalDataWriteEvent",
+      "interactive",
+      "notebookEditor"
+    ]
+  },
+  "builtInExtensions": [
+    {
+      "name": "mycode-ai-assistant",
+      "version": "0.1.0",
+      "repo": "extensions/mycode-ai-assistant"
+    }
+  ],
+  "enableTelemetry": false,
+  "telemetryConfiguration": {
+    "sendTelemetry": false
+  }
+}

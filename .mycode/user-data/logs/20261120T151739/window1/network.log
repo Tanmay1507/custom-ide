@@ -1,0 +1,7 @@
+2026-11-20 15:17:41.247 [error] #1: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch
+2026-11-20 15:17:43.628 [error] #2: https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - error POST Failed to fetch
+2026-11-20 15:17:44.496 [error] #3: https://marketplace.visualstudio.com/_apis/public/gallery/extensionquery - error POST Failed to fetch
+2026-11-20 15:17:51.768 [error] #4: https://main.vscode-cdn.net/core/stable.json - error GET Failed to fetch
+2026-11-20 15:22:41.221 [error] #5: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch
+2026-11-20 15:27:41.234 [error] #6: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch
+2026-11-20 15:32:41.239 [error] #7: https://main.vscode-cdn.net/extensions/chat.json - error GET Failed to fetch

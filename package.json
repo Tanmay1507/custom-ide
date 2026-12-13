@@ -1,0 +1,31 @@
+{
+  "name": "mycode-ide-distribution",
+  "version": "1.96.2",
+  "description": "Custom Code - OSS / VSCodium Desktop IDE Distribution with native AI Copilot sidebar",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check-prerequisites.js",
+    "bootstrap": "node scripts/bootstrap.js",
+    "build:extension": "cd extensions/mycode-ai-assistant && npm run compile",
+    "watch:extension": "cd extensions/mycode-ai-assistant && npm run watch",
+    "patch": "node scripts/apply-patches.js",
+    "dev": "node scripts/dev.js",
+    "start": "node scripts/launch-desktop.js",
+    "build:exe": "node scripts/build-exe.js",
+    "package:portable": "node scripts/package-portable.js",
+    "patch:logo": "node scripts/apply-tony-titlebar.js",
+    "restore:logo": "node scripts/restore-titlebar.js",
+    "build:dist": "node scripts/build.js"
+  },
+  "keywords": [
+    "vscode",
+    "code-oss",
+    "vscodium",
+    "ide",
+    "desktop-ide",
+    "ai-copilot",
+    "developer-tools"
+  ],
+  "author": "MyCode Team",
+  "license": "MIT"
+}

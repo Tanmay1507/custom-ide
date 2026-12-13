@@ -1,0 +1,21 @@
+2026-11-20 11:20:08.278 [info] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\main, active: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\main\v24.22.1-x64-d4bb394e)
+2026-11-20 11:20:08.279 [info] StorageMainService: creating application shared storage
+2026-11-20 11:20:08.279 [info] [shared storage] Creating shared storage database at 'c:\Users\tanmay Wagh\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+2026-11-20 11:20:08.279 [info] [shared storage] Initializing fallback application storage (path: e:\saas\ide\.mycode\user-data\User\globalStorage\state.vscdb)
+2026-11-20 11:20:08.334 [info] [shared storage] Fallback application storage initialized with 87 items
+2026-11-20 11:20:11.147 [warning] updateWindowsJumpList#setJumpList unexpected result: customCategoryAccessDeniedError
+2026-11-20 11:20:11.158 [info] update#setState idle
+2026-11-20 11:20:11.171 [info] AgentHostProcessManager: agent host started
+2026-11-20 11:20:11.251 [error] vscode-file: Refused to load resource c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\extensions\theme-seti\icons\seti.woff from vscode-file: protocol (original URL: vscode-file://vscode-app/c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/69047191fc/resources/app/extensions/theme-seti/icons/seti.woff)
+2026-11-20 11:20:20.133 [error] #1: https://update.code.visualstudio.com/api/update/win32-x64-user/stable/8a14f0cc1b08d531eb83255ea3764ae22aa932b5?u=none - error undefined net::ERR_NETWORK_CHANGED
+2026-11-20 11:20:20.133 [error] update#isLatestVersion(): failed to check for updates
+2026-11-20 11:20:20.136 [error] Error: net::ERR_NETWORK_CHANGED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+2026-11-20 11:20:42.316 [info] update#setState checking for updates
+2026-11-20 11:21:06.249 [error] #2: https://update.code.visualstudio.com/api/update/win32-x64-user/stable/8a14f0cc1b08d531eb83255ea3764ae22aa932b5?bg=true&u=none - error undefined net::ERR_SOCKET_NOT_CONNECTED
+2026-11-20 11:21:06.250 [error] Error: net::ERR_SOCKET_NOT_CONNECTED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+2026-11-20 11:21:06.250 [info] update#setState idle
+2026-11-20 12:15:27.464 [info] Extension host with pid 5832 exited with code: 0, signal: unknown.

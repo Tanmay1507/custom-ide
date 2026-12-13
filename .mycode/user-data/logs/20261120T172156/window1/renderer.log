@@ -1,0 +1,194 @@
+2026-11-20 17:21:58.309 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-20 17:21:58.342 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-20 17:21:58.343 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-11-20 17:21:58.527 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-20 17:21:58.625 [info] [AgentHost:renderer] Acquiring MessagePort to agent host...
+2026-11-20 17:21:59.390 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-20 17:22:00.566 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+2026-11-20 17:22:00.567 [info] [AgentHost:renderer] MessagePort acquired, creating client...
+2026-11-20 17:22:00.840 [info] [AgentPluginRepositoryService] Both old and new agent-plugins directories exist; skipping directory migration
+2026-11-20 17:22:01.009 [info] Started local extension host with pid 15184.
+2026-11-20 17:22:01.101 [info] Loading development extension at e:\saas\ide\extensions\mycode-ai-assistant
+2026-11-20 17:22:01.104 [error] Extension 'github.copilot-chat' appears in product.json but enables LESS API proposals than the extension wants.
+package.json (LOSES): agentSessionsWorkspace
+speech
+structuralDiff
+agentsWindowConfiguration
+chatDebug
+chatHooks
+envIsConnectionMetered
+extensionsAny
+newSymbolNamesProvider
+interactive
+codeActionAI
+activeComment
+commentReveal
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+documentFiltersExclusive
+embeddings
+findTextInFiles
+findTextInFiles2
+languageModelToolSupportsModel
+findFiles2
+textSearchProvider
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+chatParticipantAdditions
+defaultChatParticipant
+contribSourceControlInputBoxMenu
+authLearnMore
+authIssuers
+testObserver
+aiTextSearchProvider
+chatParticipantPrivate
+chatProvider
+contribDebugCreateConfiguration
+chatReferenceDiagnostic
+textSearchProvider2
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelPricing
+languageModelRateLimit
+inlineCompletionsAdditions
+chatStatusItem
+chatInputNotification
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+languageModelThinkingPart
+chatSessionsProvider
+devDeviceId
+contribEditorContentMenu
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+environmentPower
+terminalTitle
+toolInvocationApproveCombination
+chatSessionCustomizationProvider
+product.json (WINS): agentSessionsWorkspace
+agentsWindowConfiguration
+interactive
+terminalDataWriteEvent
+terminalExecuteCommandEvent
+terminalSelection
+terminalQuickFixProvider
+chatParticipantAdditions
+defaultChatParticipant
+embeddings
+chatProvider
+mappedEditsProvider
+aiRelatedInformation
+aiSettingsSearch
+codeActionAI
+findTextInFiles
+findTextInFiles2
+textSearchProvider
+textSearchProvider2
+activeComment
+commentReveal
+contribSourceControlInputBoxMenu
+contribCommentEditorActionsMenu
+contribCommentThreadAdditionalMenu
+contribCommentsViewThreadMenus
+contribChatEditorInlineGutterMenu
+extensionAffinity
+newSymbolNamesProvider
+findFiles2
+chatReferenceDiagnostic
+extensionsAny
+authLearnMore
+authIssuers
+testObserver
+aiTextSearchProvider
+documentFiltersExclusive
+chatParticipantPrivate
+contribDebugCreateConfiguration
+inlineCompletionsAdditions
+chatReferenceBinaryData
+languageModelSystem
+languageModelCapabilities
+languageModelThinkingPart
+languageModelToolSupportsModel
+chatStatusItem
+taskProblemMatcherStatus
+contribLanguageModelToolSets
+textDocumentChangeReason
+resolvers
+taskExecutionTerminal
+dataChannels
+chatSessionsProvider
+chatSessionCustomizationProvider
+devDeviceId
+contribEditorContentMenu
+tokenInformation
+toolInvocationApproveCombination
+chatPromptFiles
+mcpServerDefinitions
+tabInputMultiDiff
+workspaceTrust
+chatHooks
+chatDebug
+envIsConnectionMetered
+environmentPower
+terminalTitle
+languageModelPricing
+languageModelRateLimit
+chatInputNotification
+speech
+DELTA: structuralDiff
+2026-11-20 17:22:01.106 [error] Proceeding with EXTRA proposals (structuralDiff) because extension is in development mode. Still, this EXTENSION WILL BE BROKEN unless product.json is updated.
+2026-11-20 17:22:03.042 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-20 17:22:03.700 [info] [RemoteAgentHostProtocol] Sending initialize: address=local clientId=945a66bb-6b33-454a-bde5-99494a780c53 requestId=1
+2026-11-20 17:22:03.866 [info] [RemoteAgentHostProtocol] Initialized: address=local clientId=945a66bb-6b33-454a-bde5-99494a780c53 durationMs=5238
+2026-11-20 17:22:03.884 [info] [AgentHost:renderer] Protocol connection established; clientId=945a66bb-6b33-454a-bde5-99494a780c53
+2026-11-20 17:22:08.046 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-11-20 17:22:08.717 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:08.852 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-faa33a2f-8ca5-40ee-ad70-991fd0327334" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+2026-11-20 17:22:09.010 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.082 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-faa33a2f-8ca5-40ee-ad70-991fd0327334" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+2026-11-20 17:22:09.196 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.293 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.334 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.384 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.404 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.421 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.450 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.469 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.486 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.525 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.550 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.600 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.611 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com
+2026-11-20 17:22:09.622 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.647 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:09.663 [info] [AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+2026-11-20 17:22:10.384 [info] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-11-20 17:22:10.452 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-faa33a2f-8ca5-40ee-ad70-991fd0327334" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+2026-11-20 17:22:10.557 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-faa33a2f-8ca5-40ee-ad70-991fd0327334" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+2026-11-20 17:22:10.602 [info] [ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-faa33a2f-8ca5-40ee-ad70-991fd0327334" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+2026-11-20 17:22:10.724 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.148 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.275 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.276 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.279 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.281 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.527 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.548 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.549 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.552 [error] [AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts Could not list installed MCP servers. (refused: policy-context-unavailable)
+2026-11-20 17:22:12.717 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-11-20 17:22:14.239 [warning] [backup tracker] suspended, ignoring unregister event file:///e%3A/saas/ide/dist/MyCode-Portable/extensions/mycode-ai-assistant/package.json 
+2026-11-20 17:22:14.443 [warning] No harness descriptor found for session type agent-host-copilotcli

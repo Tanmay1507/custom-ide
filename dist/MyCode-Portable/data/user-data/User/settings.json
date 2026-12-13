@@ -1,0 +1,9 @@
+{
+  "workbench.colorTheme": "MyCode Modern Dark",
+  "window.title": "MyCode IDE - ${activeEditorShort}${dirty}",
+  "telemetry.telemetryLevel": "off",
+  "editor.fontFamily": "'Cascadia Code', 'Fira Code', Consolas, monospace",
+  "editor.fontSize": 14,
+  "editor.smoothScrolling": true,
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}

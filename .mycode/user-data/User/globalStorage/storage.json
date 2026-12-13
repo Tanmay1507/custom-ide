@@ -1,0 +1,70 @@
+{
+    "telemetry.machineId": "acacf38f8399dec06279f8b9c571f27501b3645f577b15050b814e1c6af615db",
+    "telemetry.sqmId": "{7FA32075-A8BB-4F39-B423-80876F7D8A9E}",
+    "telemetry.devDeviceId": "3b2f5f81-f11e-49b3-83b2-edc3f2c91338",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///e%3A/saas/ide",
+            "uiState": {
+                "mode": 0,
+                "x": 23,
+                "y": 0,
+                "width": 1513,
+                "height": 816,
+                "alwaysOnTop": false
+            }
+        },
+        "lastPluginDevelopmentHostWindow": {
+            "folder": "file:///e%3A/saas/ide",
+            "uiState": {
+                "mode": 0,
+                "x": 23,
+                "y": 0,
+                "width": 1513,
+                "height": 816,
+                "alwaysOnTop": false
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#07080c",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#07080c",
+            "editorBackground": "#07080c",
+            "titleBarBackground": "#050608",
+            "titleBarInactiveBackground": "#111214",
+            "titleBarBorder": "#1e293b",
+            "activityBarBackground": "#050608",
+            "activityBarBorder": "#1e293b",
+            "modernActivityBarBackground": "#050608",
+            "modernActivityBarInactiveBackground": "#050608",
+            "modernActivityBarBorder": "#26272c",
+            "modernPanelBorder": "#26272c",
+            "modernUIShellBackground": "#050608",
+            "modernUIInactiveShellBackground": "#111214",
+            "sideBarBackground": "#090b10",
+            "sideBarBorder": "#1e293b",
+            "panelBackground": "#090b10",
+            "editorGroupBorder": "#444444",
+            "editorBorder": "#26272c",
+            "surfaceBackground": "#090b10",
+            "surfaceBorder": "#26272c",
+            "agentsPanelBackground": "#090b10",
+            "agentsPanelBorder": "rgba(204, 204, 204, 0.15)",
+            "statusBarBackground": "#050608",
+            "statusBarBorder": "#1e293b",
+            "statusBarNoFolderBackground": "#68217a"
+        }
+    }
+}

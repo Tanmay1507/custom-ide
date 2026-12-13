@@ -1,0 +1,68 @@
+2026-12-06 23:23:02.342 [info] Agent Host process started successfully
+2026-12-06 23:23:02.474 [info] AgentService initialized
+2026-12-06 23:23:02.488 [info] Registering agent provider: copilotcli
+2026-12-06 23:23:02.490 [info] Registering agent provider: claude
+2026-12-06 23:23:02.491 [info] [Copilot] Auto presentation: Auto without tiers (fallback): CAPI provided no Auto tiers
+2026-12-06 23:23:02.492 [info] Registering agent provider: codex
+2026-12-06 23:23:02.495 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-12-06 23:23:02.507 [info] [Claude] Models refreshed (merged). Count: 0, 
+2026-12-06 23:23:02.567 [info] [Claude] SDK not downloaded yet; deferring the migratable chat list
+2026-12-06 23:23:02.586 [info] [AgentService] sessions_v2 import for provider copilotcli: 0 synchronized, 0 current, 0 excluded, 0 stale exclusions, 0 incomplete, 0 failed, marker set in 88ms (0 db opens, 0 db stats)
+2026-12-06 23:23:02.588 [info] [CopilotDiscovery] Started: maxCandidateWatches=32, maxConcurrentStats=4, coalesceMs=500
+2026-12-06 23:23:02.632 [info] [CommandAutoApprover] Tree-sitter initialized (bash=available, powershell=available)
+2026-12-06 23:23:02.636 [info] [CopilotDiscovery] Scan 1 started: initial=true, candidates=1, reasons={"startup":1}, watched=1, pending=1, ignoredHostEvents=0
+2026-12-06 23:23:02.637 [info] [Copilot] Listing discoverable chats...
+2026-12-06 23:23:02.637 [info] [Copilot] Starting CopilotClient...
+2026-12-06 23:23:02.639 [info] [Copilot] Enabled runtime feature flag DYNAMIC_AUTO_TIERS
+2026-12-06 23:23:02.640 [info] [Copilot] Set CLI env: GITHUB_COPILOT_INTEGRATION_ID=vscode-chat
+2026-12-06 23:23:02.640 [info] [Copilot] Enabled repository-size-gated tgrep indexed search
+2026-12-06 23:23:02.664 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-12-06 23:23:02.672 [info] [ProtocolServer] Initialize: clientId=7e8b43de-8fd6-484a-bc5a-57c262ebca4b, protocolVersions=[1.0.0, 0.10.0, 0.9.0]
+2026-12-06 23:23:02.679 [info] [Copilot] Using bundled runtime path: c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node_modules.asar.unpacked\@github\copilot-sdk-win32-x64\prebuilds\win32-x64\copilot-runtime.exe
+2026-12-06 23:23:02.679 [info] [Copilot] The Copilot runtime resolves proxies and Kerberos tickets through this agent host
+2026-12-06 23:23:03.604 [info] [WebSocketProtocol] Server listening on socket \\.\pipe\vscode-agent-host-70b1015f97e27d7fa141b48b4e77df4cfb27c71c7fd08761294652c4cf1233a7-a4JtO7nIKS-MuGrNMwjY2w
+2026-12-06 23:23:03.827 [info] [Copilot] CopilotClient started successfully
+2026-12-06 23:23:03.861 [info] [Copilot] Listed 0 SDK session(s) for discoverable chats
+2026-12-06 23:23:03.864 [info] [CopilotDiscovery] Scan 1 catalog: sdkSessions=0, candidates=0, listMs=1225, classifyMs=4, published=0, external=0, legacy=0, known=0, archivedLegacy=0, missingCwd=0, unsupportedClient=0, stale=0, failed=0
+2026-12-06 23:23:03.865 [info] [CopilotDiscovery] Scan 1 finished: elapsedMs=1229, completed=0, pending=1, watched=1, overflow=0, ignoredHostEvents=0
+2026-12-06 23:23:04.184 [info] [node-compile-cache] agent-host: packaged cache enabled (status: enabled, configured: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\agent-host, active: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\agent-host\v24.22.1-x64-d4bb394e)
+2026-12-06 23:23:06.255 [warning] [agentHostGitService] > git rev-parse --show-toplevel failed; full stderr:
+fatal: not a git repository (or any of the parent directories): .git
+
+2026-12-06 23:23:06.831 [warning] [agentHostGitService] > git rev-parse --show-toplevel failed; full stderr:
+fatal: not a git repository (or any of the parent directories): .git
+
+2026-12-06 23:23:06.845 [info] [Copilot] Creating chat ahp-chat:/cc78bdb3-db63-4817-b57a-22c0c50f5dda with a deferred backing... 
+2026-12-06 23:23:06.847 [info] [Copilot] Chat created; its backing stays deferred until the first send: ahp-session:/77a6dd3e-1af0-454e-9a33-86f1ef73210a
+2026-12-06 23:23:07.253 [info] [AgentService] pruned 0 stale external session row(s) older than 30 days
+2026-12-06 23:23:07.256 [info] [Claude] SDK not downloaded yet; deferring chat discovery
+2026-12-06 23:23:08.464 [info] [Copilot] Created hidden customization policy session
+2026-12-06 23:23:08.929 [info] [Copilot] Active client 7e8b43de-8fd6-484a-bc5a-57c262ebca4b now contributes to chat ahp-chat:/cc78bdb3-db63-4817-b57a-22c0c50f5dda
+2026-12-06 23:23:09.003 [info] [AgentHostPullRequestOperationContribution] Advertised operations changed: session=ahp-session:/77a6dd3e-1af0-454e-9a33-86f1ef73210a, primary=none, operations=[none]
+2026-12-06 23:23:09.280 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] Preparing SDK session: kind=create, configuration=ahp-session:/77a6dd3e-1af0-454e-9a33-86f1ef73210a, chat=ahp-chat:/cc78bdb3-db63-4817-b57a-22c0c50f5dda
+2026-12-06 23:23:09.298 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] Resolved system message: mode=customize sections=[identity:replace, tool_instructions:append] +content(length 1178)
+2026-12-06 23:23:09.300 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] Granting the runtime 'session' trust for trusted working directory e:\saas\ide
+2026-12-06 23:23:09.815 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] Applied SDK sandboxConfig via session.options.update
+2026-12-06 23:23:09.817 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] SDK session attached: instanceId=37650e5f-74b3-40b7-8e8f-d13762796de3, disconnectRpc=notStarted, shutdownReceived=false, disposed=false, lifetimeMs=0
+2026-12-06 23:23:09.818 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] Session opened in permission mode 'manual': requested=manual, applied=true
+2026-12-06 23:23:09.879 [warning] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] Connector MCP reconciliation skipped because the session account could not be resolved
+2026-12-06 23:23:09.939 [info] [Copilot:77a6dd3e-1af0-454e-9a33-86f1ef73210a] [warm] Started pre-warmed session: sdkSessionId=ded92736-19eb-4a6c-a883-4a7c5fa11a68, chat=ahp-chat:/cc78bdb3-db63-4817-b57a-22c0c50f5dda
+2026-12-06 23:23:09.953 [error] Error: Request session.model.list failed with message: Not authenticated
+    at handleResponse (c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node_modules.asar\@github\copilot-sdk\node_modules\vscode-jsonrpc\lib\common\connection.js:611:48)
+    at handleMessage (c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node_modules.asar\@github\copilot-sdk\node_modules\vscode-jsonrpc\lib\common\connection.js:448:20)
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:61:14)
+    at Object.handleMessage (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/node_modules.asar/@github/copilot-sdk/dist/client.js:122:42)
+    at Immediate.<anonymous> (c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node_modules.asar\@github\copilot-sdk\node_modules\vscode-jsonrpc\lib\common\connection.js:410:46)
+    at process.processImmediate (node:internal/timers:574:21) [Copilot] Failed to refresh session model configuration
+2026-12-06 23:23:10.099 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] MCP server 'github-mcp-server' not_configured (stopped) {"mcpEvent":"inventory","mcpServer":"github-mcp-server","mcpStatus":"not_configured","mcpState":"stopped","mcpSource":"builtin"}
+2026-12-06 23:28:09.953 [info] [Copilot] [warm] Discarded pre-warmed session: sdkSessionId=ded92736-19eb-4a6c-a883-4a7c5fa11a68, chat=ahp-chat:/cc78bdb3-db63-4817-b57a-22c0c50f5dda, reason=expired
+2026-12-06 23:28:09.955 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] SDK session disconnect RPC started: instanceId=37650e5f-74b3-40b7-8e8f-d13762796de3, disconnectRpc=pending, shutdownReceived=false, disposed=false, lifetimeMs=300138
+2026-12-06 23:28:10.053 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] SDK session shutdown received (routine): instanceId=37650e5f-74b3-40b7-8e8f-d13762796de3, disconnectRpc=pending, shutdownReceived=true, disposed=false, lifetimeMs=300235
+2026-12-06 23:28:10.053 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] SDK session disconnect wait completed: instanceId=37650e5f-74b3-40b7-8e8f-d13762796de3, disconnectRpc=pending, shutdownReceived=true, disposed=false, lifetimeMs=300236
+2026-12-06 23:28:10.053 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] SDK session disconnect skipped after shutdown: instanceId=37650e5f-74b3-40b7-8e8f-d13762796de3, disconnectRpc=pending, shutdownReceived=true, disposed=true, lifetimeMs=300236
+2026-12-06 23:28:10.149 [info] [Copilot:ded92736-19eb-4a6c-a883-4a7c5fa11a68] SDK session disconnect RPC completed: instanceId=37650e5f-74b3-40b7-8e8f-d13762796de3, disconnectRpc=completed, shutdownReceived=true, disposed=true, lifetimeMs=300331
+2026-12-06 23:33:14.903 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-12-07 00:55:06.709 [info] [ProtocolServer] Client disconnected: 7e8b43de-8fd6-484a-bc5a-57c262ebca4b, subscriptions=3
+2026-12-07 00:55:06.717 [info] [Copilot] BYOK bridge changed; refreshing models
+2026-12-07 00:55:06.730 [info] AgentService: shutting down all providers...
+2026-12-07 00:55:06.732 [info] [Copilot] Shutting down...

@@ -1,0 +1,82 @@
+2026-12-07 15:57:41.314 [info] Extension host with pid 7032 started
+2026-12-07 15:57:41.314 [info] Skipping acquiring lock for e:\saas\ide\.mycode\user-data\User\workspaceStorage\bb608109acf95ef1169828d1e756c70a.
+2026-12-07 15:57:41.418 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-12-07 15:57:41.715 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-12-07 15:57:41.979 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-12-07 15:57:42.193 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-12-07 15:57:42.343 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-12-07 15:57:42.855 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2026-12-07 15:57:43.081 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-12-07 15:57:43.558 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-12-07 15:57:43.653 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-12-07 15:57:43.788 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-12-07 15:57:44.161 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.openRepositoryInParentFolders', provide the URI of a resource or 'null' for any resource.
+2026-12-07 15:57:44.161 [warning] [vscode.git] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'git.showProgress', provide the URI of a resource or 'null' for any resource.
+2026-12-07 15:57:45.807 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-12-07 15:57:46.384 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onWebviewPanel:markdown.preview'
+2026-12-07 15:57:47.246 [info] Eager extensions activated
+2026-12-07 15:57:47.246 [info] [node-compile-cache] extension-host: packaged cache enabled (status: enabled, configured: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\node-compile-cache\extension-host, active: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\node-compile-cache\extension-host\v24.22.3-x64-c7cbf323)
+2026-12-07 15:57:47.461 [info] ExtensionService#_doActivateExtension TypeScriptTeam.jsts-chat-features, startup: false, activationEvent: 'onStartupFinished'
+2026-12-07 15:57:47.503 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-12-07 15:57:47.534 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-12-07 15:57:47.562 [info] ExtensionService#_doActivateExtension mycode.mycode-ai-assistant, startup: false, activationEvent: 'onStartupFinished'
+2026-12-07 15:57:47.839 [warning] [vscode.markdown-language-features] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'markdown.validate.enabled', provide the URI of a resource or 'null' for any resource.
+2026-12-07 15:57:47.877 [info] Extension 'mycode.mycode-ai-assistant' uses a document selector without scheme. Learn more about this: https://go.microsoft.com/fwlink/?linkid=872305
+2026-12-07 15:57:48.280 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-12-07 15:57:48.303 [info] ExtensionService#_doActivateExtension vscode.mermaid-markdown-features, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-12-07 15:57:48.631 [warning] [vscode.markdown-math] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'markdown.math.macros', provide the URI of a resource or 'null' for any resource.
+2026-12-07 15:57:52.452 [warning] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'search.useIgnoreFiles', provide the URI of a resource or 'null' for any resource.
+2026-12-07 15:57:52.452 [warning] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'search.useIgnoreFiles', provide the URI of a resource or 'null' for any resource.
+2026-12-07 15:57:52.455 [warning] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'search.useIgnoreFiles', provide the URI of a resource or 'null' for any resource.
+2026-12-07 15:57:52.455 [warning] Accessing a resource scoped configuration without providing a resource is not expected. To get the effective value for 'search.useIgnoreFiles', provide the URI of a resource or 'null' for any resource.
+2026-12-08 18:12:54.229 [info] Extension host terminating: received terminate message from renderer
+2026-12-08 18:12:54.284 [error] Canceled: Canceled
+	at new QC (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:157979)
+	at r._remoteCall (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:164063)
+	at Proxy.<anonymous> (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:160816)
+	at Re.<anonymous> (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:176:26742)
+	at Re.dispose (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:166:87956)
+	at yo (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:9:17504)
+	at QA._fn (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:18852)
+	at QA.dispose (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:577)
+	at aA._deactivate (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:15169)
+	at file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:12471
+	at Array.map (<anonymous>)
+	at aA._deactivateAll (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:12459)
+	at aA.terminate (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:12810)
+	at r.terminate (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:174:1076)
+	at hl (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:479:12860)
+	at eg.value (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:479:11002)
+	at E._deliver (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3606)
+	at E.fire (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3924)
+	at ya.fire (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:8627)
+	at MessagePortMain.<anonymous> (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:479:9234)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2929)
+2026-12-08 18:12:54.285 [error] Canceled: Canceled
+	at new QC (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:157979)
+	at r._remoteCall (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:164063)
+	at Proxy.<anonymous> (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:160816)
+	at Re.<anonymous> (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:176:26742)
+	at Re.dispose (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:166:87956)
+	at Db (c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\extensions\typescript-language-features\dist\extension.js:13:21569)
+	at El.dispose (c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\extensions\typescript-language-features\dist\extension.js:13:21835)
+	at LC.dispose (c:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\extensions\typescript-language-features\dist\extension.js:23:11363)
+	at yo (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:9:17504)
+	at QA._fn (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:18852)
+	at QA.dispose (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:26:577)
+	at aA._deactivate (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:15169)
+	at file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:12471
+	at Array.map (<anonymous>)
+	at aA._deactivateAll (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:12459)
+	at aA.terminate (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:172:12810)
+	at r.terminate (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:174:1076)
+	at hl (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:479:12860)
+	at eg.value (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:479:11002)
+	at E._deliver (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3606)
+	at E.fire (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:28:3924)
+	at ya.fire (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:30:8627)
+	at MessagePortMain.<anonymous> (file:///c:/Users/tanmay%20Wagh/AppData/Local/Programs/Microsoft%20VS%20Code/fd90a6deb0/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:479:9234)
+	at MessagePortMain.emit (node:events:514:28)
+	at Object.emit (node:electron/js2c/utility_init:2:2929)
+2026-12-08 18:12:54.293 [info] Extension host with pid 7032 exiting with code 0

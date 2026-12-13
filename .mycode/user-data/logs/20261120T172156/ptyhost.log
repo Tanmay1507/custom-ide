@@ -1,0 +1,6 @@
+2026-11-20 17:22:02.491 [info] [node-compile-cache] pty-host: packaged cache enabled (status: enabled, configured: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\pty-host, active: C:\Users\tanmay Wagh\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\node-compile-cache\pty-host\v24.22.1-x64-d4bb394e)
+2026-11-20 17:22:02.491 [info] Revived process, old id bb608109acf95ef1169828d1e756c70a-1 -> new id 1
+2026-11-20 17:22:03.047 [info] Expanding terminal instance, old id bb608109acf95ef1169828d1e756c70a-1 -> new id 1
+2026-11-20 17:22:04.031 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-11-20 17:22:04.031 [info] Persistent process reconnection "1"
+2026-11-20 17:22:04.416 [info] Persistent process "1": Replaying 1868 chars and 1 size events

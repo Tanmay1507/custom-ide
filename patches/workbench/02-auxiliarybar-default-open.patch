@@ -1,0 +1,11 @@
+--- a/src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarPart.ts
++++ b/src/vs/workbench/browser/parts/auxiliarybar/auxiliaryBarPart.ts
+@@ -48,7 +48,7 @@ export class AuxiliaryBarPart extends PaneCompositePart {
+ 	constructor(
+ 		@INotificationService notificationService: INotificationService,
+ 		@IStorageService storageService: IStorageService,
+-		@ITelemetryService telemetryService: ITelemetryService,
++		@ITelemetryService telemetryService: ITelemetryService
+ 	) {
+ 		super(
+ 			Parts.AUXILIARYBAR_PART,
