@@ -1,3 +1,0 @@
-2026-11-20 12:37:36.064 [error] #4: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NAME_NOT_RESOLVED
-2026-11-20 12:42:48.293 [error] #5: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NAME_NOT_RESOLVED
-2026-11-20 13:58:30.606 [error] #6: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NETWORK_IO_SUSPENDED

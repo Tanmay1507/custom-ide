@@ -1,2 +1,0 @@
-2026-11-20 11:20:20.137 [error] #1: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_NETWORK_CHANGED
-2026-11-20 11:31:04.994 [error] #3: https://main.vscode-cdn.net/extensions/marketplace.json - error GET net::ERR_CONNECTION_TIMED_OUT
